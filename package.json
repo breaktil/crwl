@@ -1,0 +1,13 @@
+{
+  "name": "wp-security-scanner",
+  "version": "1.0.0",
+  "description": "WordPress security crawler — backdoors, robots.txt, XSS, admin exposure",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
